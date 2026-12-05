@@ -16,22 +16,22 @@ import { SubscriptionService } from '../../services/subscription.service';
         [metaValue]="campaignCountLabel()"
       />
 
-      <div class="mt-8 p-6 bg-[#11161F] border border-[#1E293B] rounded-[6px]">
+      <div class="mt-8 p-6 bg-[#FFFFFF] border border-[#E2E8F0] rounded-[6px]">
         <div class="flex items-center justify-between gap-4">
           <div class="flex items-center gap-3">
-            <svg class="w-5 h-5 text-[#10B981] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <svg class="w-5 h-5 text-[#059669] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
               <path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
               <path d="M21 12a2 2 0 0 0-2-2h-4a2 2 0 0 0 0 4h4a2 2 0 0 0 2-2Z" />
             </svg>
-            <h2 id="wallet-heading" class="text-[18px] font-medium text-[#F8FAFC] m-0">
+            <h2 id="wallet-heading" class="text-[18px] font-medium text-[#0F172A] m-0">
               Kart kampanyaları iskeleti
             </h2>
           </div>
-          <span class="font-mono-num text-[13px] text-[#94A3B8]">
+          <span class="font-mono-num text-[13px] text-[#64748B]">
             {{ activeCurrency() }}
           </span>
         </div>
-        <p class="mt-3 text-[15px] text-[#94A3B8] m-0">
+        <p class="mt-3 text-[15px] text-[#475569] m-0">
           Kart bazlı havuz kullanım çubukları ve kampanya optimizasyon motoru sonraki adımda bu alana eklenecektir.
         </p>
       </div>

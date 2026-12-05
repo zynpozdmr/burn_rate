@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { NavbarComponent } from './components';
+import { NavbarComponent, SubscriptionDrawerComponent } from './components';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, NavbarComponent],
+  imports: [RouterOutlet, NavbarComponent, SubscriptionDrawerComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

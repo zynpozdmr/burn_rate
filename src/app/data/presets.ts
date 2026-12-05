@@ -86,6 +86,15 @@ export const PLATFORM_PRESETS: PlatformPreset[] = [
     plans: [
       { id: 'claude-pro-monthly', name: 'Pro', priceTry: 950, billingCycle: 'monthly' }
     ]
+  },
+  {
+    id: 'chatgpt-plus',
+    name: 'ChatGPT Plus',
+    category: 'ai',
+    brandColor: '#10A37F',
+    plans: [
+      { id: 'chatgpt-plus-monthly', name: 'Plus', priceTry: 750, billingCycle: 'monthly' }
+    ]
   }
 ];
 

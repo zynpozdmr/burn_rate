@@ -1,15 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --bg-obsidian: #090C10;
-  --surface-card: #11161F;
-  --surface-elevated: #161D29;
-  --border-hairline: #1E293B;
-  --ink-primary: #F8FAFC;
-  --ink-muted: #94A3B8;
-  --ink-subtle: #64748B;
-  --accent-emerald: #10B981;
-  --accent-emerald-hover: #059669;
+  --bg-canvas: #F8FAFC;
+  --surface-card: #FFFFFF;
+  --surface-muted: #F1F5F9;
+  --border-hairline: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --ink-primary: #0F172A;
+  --ink-secondary: #475569;
+  --ink-muted: #64748B;
+  --accent-emerald: #059669;
+  --accent-emerald-soft: #ECFDF5;
+  --accent-navy: #1E293B;
 
   --r-sm: 4px;
   --r-md: 6px;
@@ -31,7 +33,7 @@
   }
 
   html {
-    background-color: var(--bg-obsidian);
+    background-color: var(--bg-canvas);
     color: var(--ink-primary);
     font-family: var(--font-sans);
     scroll-padding-top: var(--nav-h);
@@ -40,7 +42,7 @@
   body {
     margin: 0;
     min-height: 100svh;
-    background-color: var(--bg-obsidian);
+    background-color: var(--bg-canvas);
     color: var(--ink-primary);
     font-size: 16px;
     line-height: 1.5;
@@ -58,13 +60,19 @@
 }
 
 .br-wrap {
-  width: min(100% - 48px, 1280px);
+  width: min(100% - 32px, 1280px);
   margin-inline: auto;
+}
+
+@media (min-width: 640px) {
+  .br-wrap {
+    width: min(100% - 48px, 1280px);
+  }
 }
 
 @media (min-width: 1024px) {
   .br-wrap {
-    width: min(100% - 160px, 1280px);
+    width: min(100% - 120px, 1280px);
   }
 }
 
@@ -74,8 +82,8 @@
   left: 16px;
   z-index: 60;
   padding: 10px 16px;
-  background-color: var(--accent-emerald);
-  color: #04120D;
+  background-color: var(--accent-navy);
+  color: #FFFFFF;
   font-weight: 600;
   font-size: 14px;
   border-radius: var(--r-sm);
@@ -114,7 +122,7 @@
   right: 12px;
   bottom: 0;
   height: 2px;
-  background-color: var(--accent-emerald);
+  background-color: var(--accent-navy);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 160ms var(--ease-ui);
@@ -123,6 +131,19 @@
 .br-nav-link:hover::after,
 .br-nav-link.is-active::after {
   transform: scaleX(1);
+}
+
+@keyframes br-drawer-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.br-drawer-enter {
+  animation: br-drawer-in 220ms var(--ease-enter) forwards;
 }
 
 @media (prefers-reduced-motion: reduce) {
